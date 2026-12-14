@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Listen Along Unlocker",
+  "version": "1.2",
+  "description": "Fixes Discord's wrong 'not a Spotify Premium member' popup so Listen Along works in Discord on the web.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://discord.com/*",
+        "https://*.discord.com/*"
+      ],
+      "js": [
+        "patch.js",
+        "listen-along.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": false
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
